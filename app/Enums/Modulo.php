@@ -11,6 +11,7 @@ enum Modulo: string
     // ejemplo:inicio
     case Productos = 'productos';
     // ejemplo:fin
+    case Marcas = 'marcas';
     case Usuarios = 'usuarios';
     case Roles = 'roles';
 
@@ -20,6 +21,7 @@ enum Modulo: string
             // ejemplo:inicio
             self::Productos => 'Productos',
             // ejemplo:fin
+            self::Marcas => 'Marcas',
             self::Usuarios => 'Usuarios',
             self::Roles => 'Roles y permisos',
         };
